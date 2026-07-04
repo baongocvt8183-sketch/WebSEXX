@@ -1,2 +1,2 @@
 # WebSEXX
-Web như cu
+Web 
